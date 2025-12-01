@@ -24,8 +24,7 @@ Custom audio effects
 
 📦 Setup Instructions
 Clone the repository:
-git clone https://github.com/Prasenjit-Man-Swarnakar/calling-jadoo.git
-
+git clone https://github.com/Prasenjit-Man-Swarnakar/Jadoo-Calling.....git
 Open the folder
 Run index.html in your browser
 Enjoy the simulation!
@@ -43,6 +42,6 @@ If you want, I can create a cleaner modern UI or add new features.
 👤 Author
 Prasenjit Man Swarnakar
 Frontend Developer | Tech Enthusiast
-GitHub: https://github.com/Prasenjit-Man-Swarnakar
+GitHub: https://github.com/Prasenjit-Man-Swarnakar/Jadoo-Calling.....git
 LinkedIn: https://www.linkedin.com/in/prasenjit-man57?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
 Email: swarnakarprasenjitman@gmail.com"# Jadoo-calling..." 
